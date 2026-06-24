@@ -1,0 +1,134 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f172a,#1e3a8a);
+}
+
+.container{
+    width:450px;
+    background:#ffffff;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.25);
+}
+
+.container h1{
+    color:#0f172a;
+    font-size:2.2rem;
+    margin-bottom:25px;
+    font-weight:600;
+}
+
+#display{
+    font-size:3.5rem;
+    font-weight:700;
+    color:#2563eb;
+    margin:25px 0;
+    letter-spacing:2px;
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-top:20px;
+}
+
+.buttons button{
+    padding:12px 22px;
+    border:none;
+    border-radius:10px;
+    font-size:1rem;
+    font-weight:500;
+    cursor:pointer;
+    transition:all 0.3s ease;
+}
+
+.buttons button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Start Button */
+.buttons button:nth-child(1){
+    background:#22c55e;
+    color:white;
+}
+
+/* Pause Button */
+.buttons button:nth-child(2){
+    background:#f59e0b;
+    color:white;
+}
+
+/* Reset Button */
+.buttons button:nth-child(3){
+    background:#ef4444;
+    color:white;
+}
+
+/* Lap Button */
+.buttons button:nth-child(4){
+    background:#2563eb;
+    color:white;
+}
+
+h2{
+    margin-top:35px;
+    color:#0f172a;
+    font-size:1.4rem;
+}
+
+#laps{
+    margin-top:15px;
+    list-style:none;
+    max-height:220px;
+    overflow-y:auto;
+}
+
+#laps li{
+    background:#f8fafc;
+    border-left:4px solid #2563eb;
+    padding:12px;
+    margin:8px 0;
+    border-radius:8px;
+    text-align:left;
+    font-weight:500;
+    color:#334155;
+}
+
+#laps::-webkit-scrollbar{
+    width:6px;
+}
+
+#laps::-webkit-scrollbar-thumb{
+    background:#94a3b8;
+    border-radius:10px;
+}
+
+@media(max-width:500px){
+
+    .container{
+        width:90%;
+        padding:25px;
+    }
+
+    #display{
+        font-size:2.5rem;
+    }
+
+    .buttons button{
+        width:100%;
+    }
+}

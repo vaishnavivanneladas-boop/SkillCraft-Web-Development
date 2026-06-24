@@ -1,0 +1,166 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    overflow-x:hidden;
+}
+
+/* Navbar */
+#navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:transparent;
+    transition:all 0.4s ease;
+    z-index:1000;
+}
+
+#navbar.scrolled{
+    background:#0f172a;
+    box-shadow:0 4px 15px rgba(0,0,0,0.3);
+}
+
+.logo{
+    font-size:2rem;
+    font-weight:700;
+    color:white;
+    letter-spacing:1px;
+}
+
+#navbar ul{
+    display:flex;
+    list-style:none;
+}
+
+#navbar ul li{
+    margin-left:30px;
+}
+
+#navbar ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:1.1rem;
+    font-weight:600;
+    padding:10px 18px;
+    border-radius:25px;
+    transition:0.3s;
+}
+
+#navbar ul li a:hover{
+    background:white;
+    color:#2563eb;
+    transform:translateY(-2px);
+}
+
+/* Sections */
+.section{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:100px 40px;
+}
+
+/* Home */
+.home{
+    background:linear-gradient(135deg,#2563eb,#06b6d4);
+    color:white;
+}
+
+.home h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.home p{
+    font-size:1.4rem;
+    max-width:800px;
+    line-height:1.8;
+}
+
+/* About */
+#about{
+    background:#f8fafc;
+}
+
+#about h1,
+#services h1,
+#contact h1{
+    font-size:3rem;
+    color:#1e293b;
+    margin-bottom:20px;
+}
+
+#about p,
+#services p,
+#contact p{
+    font-size:1.2rem;
+    max-width:900px;
+    line-height:1.8;
+    color:#475569;
+}
+
+/* Services */
+#services{
+    background:#e0f2fe;
+}
+
+/* Contact */
+#contact{
+    background:#dbeafe;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    #navbar{
+        padding:15px 20px;
+        flex-direction:column;
+    }
+
+    #navbar ul{
+        margin-top:15px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    #navbar ul li{
+        margin:8px;
+    }
+
+    .logo{
+        font-size:1.6rem;
+    }
+
+    .home h1{
+        font-size:2.5rem;
+    }
+
+    .home p{
+        font-size:1.1rem;
+    }
+
+    #about h1,
+    #services h1,
+    #contact h1{
+        font-size:2.2rem;
+    }
+
+    #about p,
+    #services p,
+    #contact p{
+        font-size:1rem;
+    }
+}
